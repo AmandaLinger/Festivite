@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Festivite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Leckerli+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Baloo+2:wght@400..800&family=Leckerli+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Baloo+2:wght@400..800&family=Leckerli+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <div id="site">
+        <div class="aside">
+            <header>
+                <img src="assets/img/logo.svg" alt="logo Festivite">
+                <h1>Festivite</h1>
+                <h2>Crie um convite digital para o seu evento</h2>
+            </header>
+            <img src="assets/img/Background.png" alt="Imagem de um bolo de aniversário" class="Background">
+        </div>
+
+        <main>
+            <form method="post" enctype="multipart/form-data">
+                <fieldset class="info-evento">
+                    <div class="info">
+                        <img src="assets/img/calendar.svg" alt="ícone de calendário">
+                        <span>Sobre o evento</span>
+                    </div>
+
+                    <div class="input-wrapper">
+                        <label for="titulo">Título</label>
+                        <input name="titulo" id="titulo" type="text" placeholder="Nome do evento">
+                    </div>
+
+                    <div class="input-date">
+                        <div class="input-wrapper">
+                            <label for="inicio">Início</label>
+                            <input type="date" id="inicio" placeholder="AAAA/MM/DD, --:--">
+                        </div>
+
+                        <div class="input-wrapper">
+                            <label for="fim">Fim</label>
+                            <input type="date" id="fim" placeholder="AAAA/MM/DD, --:--">
+                        </div>
+                    </div>
+
+                    <div class="info-wrapper">
+                        <div class="tipo">
+                            <label for="tipo">Tipo</label>
+                            <div class="button-wrapper">
+                                <button>
+                                    <img src="assets/img/building-2.svg" alt="Icone de apartamento">
+                                    <span>Presencial</span>
+                                </button>
+                                <button>
+                                    <img src="assets/img/video.svg" alt="Icone de camera">
+                                    <span>Online</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="local-wrapper">
+                            <div class="local">
+                                <label for="local">Local</label>
+                                <input type="text" id="local" placeholder="Link ou endereço">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="descricao">
+                        <label for="descricao">Descrição</label>
+                        <textarea name="descricao" id="descricao" placeholder="Escreva sobre os detalhes do evento"></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset class="personalizacao">
+                    <div class="personalizacao">
+                        <img src="assets/img/paintbrush-vertical.svg" alt="icone de pincel">
+                        <span>Personalização</span>
+                    </div>
+
+                    <div class="cor">
+                        <label for="cor">Cor principal</label>
+                        <div class="radio-wrapper">
+                            <button class="azul"></button>
+
+                            <button class="roxo"></button>
+
+                            <button class="violeta"></button>
+
+                            <button class="rosa"></button>
+
+                            <button class="vermelho"></button>
+
+                            <button class="laranja"></button>
+
+                            <button class="amarelo"></button>
+
+                            <button class="lima"></button>
+
+                            <button class="lima"></button>
+
+                            <button class="ciano"></button>
+                        </div>
+                    </div>
+
+                        <div class="tema-wrapper">
+                            <label>Tema do evento</label>
+
+                            <div class="container-temas">
+                                <div class="tema">
+                                    <img src="assets/img/Image.png" alt="Foto de aniversário">
+                                    <span>Aniversário</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-1.png" alt="Foto de festa infantil">
+                                    <span>Infantil</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-2.png" alt="Foto de formatura">
+                                    <span>Formatura</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-3.png" alt="Foto de casamento">
+                                    <span>Casamento</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-4.png" alt="Foto de Cha de bebe">
+                                    <span>Chá de bebê</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-5.png" alt="Foto de cha de panela">
+                                    <span>Chá de panela</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-6.png" alt="Foto de carnaval">
+                                    <span>Carnaval</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-7.png" alt="Foto de pascoa">
+                                    <span>Páscoa</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-8.png" alt="Foto de são joão">
+                                    <span>São João</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-9.png" alt="Foto de halloween">
+                                    <span>Hallowen</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-10.png" alt="Foto de natal">
+                                    <span>Natal</span>
+                                </div>
+
+                                <div class="tema">
+                                    <img src="assets/img/Image-11.png" alt="Foto de outras comemorações">
+                                    <span>Outros</span>
+                                </div>
+                            </div>
+
+                            <div class="info-estilo">
+                                <div class="estilo">
+                                    <label for="estilo">Estilo</label>
+                                    <input type="radio" id="estilo">
+                                </div>
+
+                                <div class="capa">
+                                    <label for="capa">Foto de capa</label>
+                                    <div class="eviar-arquivo">
+                                        <input type="file" id="capa" name="capa">
+                                        <img src="assets/img/upload.svg" alt="icone de upload">
+                                        <span>Selecionar</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                </fieldset>
+
+                <fieldset class="input-dados">
+                    <div class="info">
+                        <img src="assets/img/contact.svg" alt="Icone de contato">
+                        <span>Dados para contato</span>
+                    </div>
+
+                    <div class="dados">
+                        <label for="nome">Nome</label>
+                        <input type="text" name="nome" id="nome" placeholder="Nome completo">
+                    </div>
+
+                    <div class="dados-adicionais">
+                        <div class="email">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+                        </div>
+
+                        <div class="telefone">
+                            <label for="telefone">Telefone</label>
+                            <input type="text" id="telefone" placeholder="(99) 99999-9999">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="termos">
+                        <div class="terms-wrapper">
+                            <div class="checkbox-image"></div>
+                            <input type="checkbox" name="terms" id="terms">
+                            <label for="terms">Declaro que li e concordo com os <strong> Termos e Condições </strong> e com a <strong>Política de Privacidade</strong></label>
+                        </div>
+
+                        <div class="terms-wrapper">
+                            <div class="checkbox-image"></div>
+                            <input type="checkbox" name="terms" id="terms">
+                            <label for="terms">Aceito receber atualizações e promoções por e-mail</label>
+                        </div>
+
+                        <div class="terms-wrapper">
+                            <div class="checkbox-image"></div>
+                            <input type="checkbox" name="terms" id="terms">
+                            <label for="terms">Aceito receber atualizações e promoções por SMS</label>
+                        </div>
+
+                        <button>
+                            <img src="assets/img/ticket.svg" alt="icone de ticket">
+                            <span>Gerar convite</span>
+                        </button>
+                </fieldset>
+            </form>
+        </main>
+    </div>
+</body>
+</html> 

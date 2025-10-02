@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#site{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+    height: 100vh;
+    overflow: hidden;
+
+    & main{
+        background-color:var(--shape-background);
+    }
+}
+
+.background{
+    display: flex;
+}
+
+header{
+    & h1{
+        font-family: var(--font-family);
+        color: var(--pink);
+    }
+}
+
+.info{
+    color: var(--text-heading);
+}
