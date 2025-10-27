@@ -71,9 +71,6 @@ header{
     margin-bottom: 40px;
 }
 
-.titulo label{
-    
-}
 
 .info{
     color: var(--text-heading);
@@ -86,11 +83,7 @@ header{
     gap:12px;
     margin-bottom: 24px;
 
-    & img{
-        color: var(--input-placeholder);
-    }
 }
-
 
 
 .input-wrapper{
@@ -101,22 +94,36 @@ header{
     display: grid;
 }
 
+.input-wrapper input {
+    background-color: var(--input-base);
+    color: var(--input-placeholder) ;
+    border-color: var(--input-stroke);
+    border: 1px;
+    border-radius: 8px;
+    padding: 12px;
+}
+
 .info-wrapper{
     color: var(--text-heading);
     font-family: var(--font-legend);
     gap: 10px ;
     margin-bottom: 10px;
-    display: flex;
-    gap: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
-
+.tipo{
+    display: grid;
+    gap: 12px;
+}
 .button-wrapper button{
+    align-content: center;
     background-color: var(--input-base);
     color: var(--text-body);
     display: flex;
     align-items: center;
+    justify-content: center;
     border: none;
-    padding: 8px;
+    padding: 10px;
     border-radius:4px;
 
     & img{
@@ -129,25 +136,137 @@ header{
     background-color: var(--input-stroke);
 }
 
-.input-date{
-    display: flex;
-    gap: 16px;
+.button-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 
-.local-wrapper{
-        display: grid;
+.input-date{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.local{
+    display: grid;
+    gap: 12px;
+}
+
+.local input{
+    border: none;
+    background-color: var(--input-base);
+    color: var(--text-body);
+    padding: 12px;
+    border-radius: 8px;
 }
 
 .descricao{
     color: var(--text-heading);
     font-family: var(--font-legend);
     display: grid;
+    gap: 12px ;
+}
+
+.descricao textarea{
+    border: none;
+    background-color: var(--input-base);
+    color: var(--text-body);
+    padding: 12px;
+    border-radius: 8px;    
+    margin-bottom: 24px;
+    font-family: var(--font-legend);
 }
 
 .cor{
     color: var(--text-heading);
-    font-family: var(--font-legend)
+    font-family: var(--font-legend);
+    margin-bottom: 28px;
 }
+
+.radio-wrapper{
+    margin-top: 16px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    .azul{
+        background-color: var(--brand-light);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;
+    }
+    .roxo{
+        background-color: var(--navy);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .violeta{
+        background-color: var(--purple);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .rosa{
+        background-color: var(--fuschia);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .vermelho{
+        background-color: var(--pink);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .laranja{
+        background-color: var(--danger);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .amarelo{
+        background-color: var(--orange);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .lima{
+        background-color: var(--yellow);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .verde{
+        background-color: var(--lime);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .ciano{
+        background-color: var(--green);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .azulclaro{
+        background-color: var(--cyan);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+}
+
 
 .tema-wrapper{
     color: var(--text-heading);
