@@ -1,0 +1,89 @@
+.cor{
+    color: var(--text-heading);
+    font-family: var(--font-legend);
+    margin-bottom: 28px;
+}
+
+.radio-wrapper{
+    margin-top: 16px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    .azul{
+        background-color: var(--brand-light);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;
+    }
+    .roxo{
+        background-color: var(--navy);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .violeta{
+        background-color: var(--purple);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .rosa{
+        background-color: var(--fuschia);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .vermelho{
+        background-color: var(--pink);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .laranja{
+        background-color: var(--danger);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ;  
+    }
+    .amarelo{
+        background-color: var(--orange);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .lima{
+        background-color: var(--yellow);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .verde{
+        background-color: var(--lime);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .ciano{
+        background-color: var(--green);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+    .azulclaro{
+        background-color: var(--cyan);
+        height: 35px;
+        width: 35px;
+        border-radius: 100px;
+        border: 6px solid #2D3136 ; 
+    }
+}

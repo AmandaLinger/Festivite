@@ -1,0 +1,43 @@
+.container-temas {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px; 
+  justify-items: center; 
+}
+
+.tema-wrapper label{
+    color: var(--text-heading); 
+    font-family: var(--font-legend)
+}
+.tema {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--shape-button);
+  border-radius: 8px;
+  overflow: hidden;
+  width: fit-content;
+  padding: 4px;
+  margin-bottom: 28px ;
+}
+
+.tema:hover {
+  outline: 3px solid #59B2FF;
+  outline-offset: -3px;
+  transform: scale(1.02); /* leve destaque opcional */
+}
+
+.tema img {
+  width: 120px;
+  height: 80px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.tema div {
+  margin-top: 4px;
+  font-family: var(--font-legend);
+  color: var(--text-heading);
+}

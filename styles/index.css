@@ -1,3 +1,7 @@
 @import url(global.css);
 @import url(colors.css);
 @import url(fonts.css);
+
+@import url(informacoesevento.css);
+@import url(personalizacao.css);
+@import url(temaevento.css);

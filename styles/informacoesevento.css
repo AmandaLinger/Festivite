@@ -1,0 +1,114 @@
+.titulo{
+    color: var(--text-heading);
+    font-family: var(--font-subtitle);
+    font-weight: bold;
+
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+
+.info{
+    color: var(--text-heading);
+    font-family: var(--font-subtitle);
+    font-weight: bold;
+    font-size: 18px;
+
+    display: flex;
+    align-items: center;
+    gap:12px;
+    margin-bottom: 24px;
+
+}
+
+
+.input-wrapper{
+    color: var(--text-heading);
+    font-family: var(--font-legend);
+    gap: 10px ;
+    margin-bottom: 10px;
+    display: grid;
+}
+
+.input-wrapper input {
+    background-color: var(--input-base);
+    color: var(--input-placeholder) ;
+    border-color: var(--input-stroke);
+    border: 1px;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.info-wrapper{
+    color: var(--text-heading);
+    font-family: var(--font-legend);
+    gap: 10px ;
+    margin-bottom: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.tipo{
+    display: grid;
+    gap: 12px;
+}
+.button-wrapper button{
+    align-content: center;
+    background-color: var(--input-base);
+    color: var(--text-body);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    padding: 10px;
+    border-radius:4px;
+
+    & img{
+        height: 16px;
+        padding-right: 5px;
+    }
+}
+
+.button-wrapper button:hover{
+    background-color: var(--input-stroke);
+}
+
+.button-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.input-date{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.local{
+    display: grid;
+    gap: 12px;
+}
+
+.local input{
+    border: none;
+    background-color: var(--input-base);
+    color: var(--text-body);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.descricao{
+    color: var(--text-heading);
+    font-family: var(--font-legend);
+    display: grid;
+    gap: 12px ;
+}
+
+.descricao textarea{
+    border: none;
+    background-color: var(--input-base);
+    color: var(--text-body);
+    padding: 12px;
+    border-radius: 8px;    
+    margin-bottom: 24px;
+    font-family: var(--font-legend);
+}
