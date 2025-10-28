@@ -1,0 +1,21 @@
+.gerar-convite{
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: var(--brand-dark) ;
+    border: none;
+
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 12px;
+
+    font-family: var(--font-legend);
+    color: var(--text-heading);
+    margin-bottom: 80px;
+
+
+    & img{
+        height: 20px;
+        width: 20px;
+    }
+}

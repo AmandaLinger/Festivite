@@ -1,0 +1,65 @@
+
+.terms-wrapper label strong{
+    color: var(--brand-light);
+}
+.termos-obrigatorios{
+    margin-bottom: 48px;
+}
+
+.terms-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin-bottom: 8px;
+  color: var(--text-body);
+  font-family: 'Lilita One', sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Esconde o checkbox padrão */
+.terms-wrapper input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: transparent;
+  border: 1.5px solid var(--input-stroke);
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+/* Efeito hover */
+.terms-wrapper input[type="checkbox"]:hover {
+  border-color: var(--brand-light);
+}
+
+/* Quando marcado */
+.terms-wrapper input[type="checkbox"]:checked {
+  background-color: var(--input-base);
+  border-color: var(--brand-light);
+
+}
+
+/* Check interno */
+.terms-wrapper input[type="checkbox"]:checked::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  width: 4px;
+  height: 8px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Label */
+.terms-wrapper label {
+  cursor: pointer;
+  color: var(--text-body);
+
+  display: flex;
+  align-items: center;
+}
