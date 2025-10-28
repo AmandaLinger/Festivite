@@ -1,0 +1,56 @@
+.info-estilo{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-bottom: 48px;
+}
+
+.capa {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; 
+  color: var(--text-body);
+  font-family: 'Lilita One', sans-serif;
+}
+
+.enviar-arquivo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Esconde o input padrão */
+.enviar-arquivo input[type="file"] {
+  display: none;
+}
+
+.botao-upload {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--shape-button); 
+  color: var(--text-body);
+  padding: 6px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--shape-button);
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+
+.botao-upload img {
+  width: 16px;
+  height: 16px;
+  opacity: 0.9;
+}
+
+.botao-upload:hover {
+  background-color: var(--shape-button);
+  transform: scale(1.03);
+}
+
+.arquivo-nome {
+  font-size: 14px;
+  color: var(--text-body);
+  opacity: 0.8;
+}

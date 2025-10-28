@@ -1,0 +1,65 @@
+.estilo {
+  display: flex;
+  flex-direction: column; 
+  gap: 16px;
+  color: #dcdcdc;
+  font-family: 'Lilita One', sans-serif;
+}
+
+/* Linha do switch + texto */
+.tema-escuro {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+}
+
+/* Switch base */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+
+/* Esconde o input padrão */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider visual */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background-color: var(--input-base);
+  border-radius: 20px;
+  transition: 0.3s;
+  border: 1px solid var(--input-stroke);
+}
+
+/* Bolinha */
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 14px;
+  width: 14px;
+  left: 3px;
+  bottom: 3px;
+  background-color: var(--input-stroke);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* Quando ativado */
+.switch input:checked + .slider {
+  background-color: var(--input-stroke);
+  border-color: var(--input-base);
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(20px);
+  background-color: var(--text-body);
+}
