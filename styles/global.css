@@ -74,4 +74,23 @@ header{
 
 /*fotocapa.css*/
 
+/*dadosdecontato.css*/
+
+.termos{
+    font-family: var(--font-legend);
+    color: var(--text-body);
+}
+
+.termos strong{
+    color: var(--brand-light);
+}
+
+.checkbox-image{
+    background-color: var(--input-base);
+    border: 0.5 solid var(--input-stroke);
+}
+
+.termos-obrigatorios{
+    margin-bottom: 48px;
+}
 

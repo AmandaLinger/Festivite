@@ -1,0 +1,63 @@
+.dados{
+    display: grid;
+    gap: 8px ;
+    color: var(--text-body);
+    font-family: var(--font-legend) ;
+    margin-bottom: 12px;
+}
+
+.dados input{
+    padding: 12px;
+    border-radius: 8px;
+    background-color: var(--input-base);
+    border: 2px solid var(--danger);
+}
+
+.dados span{
+    font-size: 14px;
+    color: var(--danger);
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    & img{
+        height: 16px;
+        width: 16px;
+    }
+}
+
+.dados-adicionais{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 48px;
+}
+
+.email{
+    display: grid;
+    gap: 8px ;
+    color: var(--text-body);
+    font-family: var(--font-legend) ;
+    margin-bottom: 12px;
+}
+
+.email input{
+    padding: 12px;
+    border-radius: 8px;
+    background-color: var(--input-base);
+}
+
+.telefone{
+    display: grid;
+    gap: 8px ;
+    color: var(--text-body);
+    font-family: var(--font-legend) ;
+    margin-bottom: 12px;
+}
+
+.telefone input{
+    padding: 12px;
+    border-radius: 8px;
+    background-color: var(--input-base);
+}
